@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab10.1a/lab10.1a.vcxproj" Id="437841ab-2010-480d-a031-295271ca4225" />
+  <Project Path="UnitTest10.1a/UnitTest10.1a.vcxproj" Id="abf7edac-f169-4d24-8d20-0ce4b33965c1" />
+  <Project Path="lab10.1b/lab10.1b.vcxproj" Id="bd3eea77-6336-47ce-a917-e933afe97cca" />
+  <Project Path="UnitTest10.1b/UnitTest10.1b.vcxproj" Id="50608451-78ba-4831-8139-eb81e53d792d" />
+  <Project Path="lab10.2a/lab10.2a.vcxproj" Id="a5a1d159-3991-4370-8297-85ef21a734db" />
+  <Project Path="UnitTest10.2a/UnitTest10.2a.vcxproj" Id="a4b71d53-3970-4dab-8449-57fd7220d1d0" />
+  <Project Path="lab10.2b/lab10.2b.vcxproj" Id="c24e9764-dcbb-43b3-b146-b11f6122652b" />
+  <Project Path="UnitTest10.2b/UnitTest10.2b.vcxproj" Id="3f25eb89-b974-477a-8b23-4e0908b751cf" />
+</Solution>
